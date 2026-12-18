@@ -561,8 +561,8 @@ h1 span {
 
 /* =========================================================
    17. CLICKABLE PLAYER CARDS
-   Used by band.html profile links.
 ========================================================= */
+
 .profile-link {
     display: block;
     height: 100%;
@@ -570,8 +570,12 @@ h1 span {
     text-decoration: none;
 }
 
+/* Highlight clickable profiles */
+
 .profile:has(.profile-link) {
-    transition: transform 0.2s ease, border-color 0.2s ease;
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
 }
 
 .profile:has(.profile-link):hover,
@@ -580,51 +584,88 @@ h1 span {
     transform: translateY(-3px);
 }
 
+
 /* =========================================================
-   18. CSS-ONLY PLAYER PROFILE POP-UPS
-   Each card href must match the corresponding modal id.
+   18. PLAYER PROFILE OVERLAY
+
+   Displays the selected player above the band page.
 ========================================================= */
+
+/* Full-screen dark overlay */
+
 .profile-modal {
     position: fixed;
     inset: 0;
-    z-index: 1000;
+
+    z-index: 9999;
+
     display: none;
     align-items: center;
     justify-content: center;
+
     padding: 24px;
+
+    background: rgba(0, 0, 0, 0.88);
+
     overflow-y: auto;
-    background: rgba(0, 0, 0, 0.9);
 }
+
+/* Open the selected profile */
 
 .profile-modal:target {
     display: flex;
 }
 
+
+/* Profile window */
+
 .profile-modal-content {
     position: relative;
+
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1.2fr);
+
     width: min(850px, 100%);
     max-height: calc(100dvh - 48px);
-    overflow-y: auto;
+
     background: var(--panel);
+
     border: 1px solid var(--line);
     border-radius: 18px;
+
+    overflow-y: auto;
+
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
 }
+
+
+/* Close button */
 
 .profile-modal-close {
     position: absolute;
-    top: 12px;
-    right: 18px;
-    z-index: 2;
-    display: grid;
-    place-items: center;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
+    top: 15px;
+    right: 15px;
+
+    z-index: 10;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
     background: #292323;
     color: var(--gold);
+
+    border-radius: 50%;
+
     font-size: 30px;
+    text-decoration: none;
+
+    transition: background-color 0.2s ease;
 }
 
 .profile-modal-close:hover,
@@ -633,13 +674,22 @@ h1 span {
     color: var(--white);
 }
 
+
+/* Large player photograph */
+
 .profile-modal-image {
     display: block;
+
     width: 100%;
     height: 100%;
+
     max-height: 550px;
+
     object-fit: cover;
 }
+
+
+/* Player information */
 
 .profile-modal-info {
     padding: 45px 35px;
@@ -660,16 +710,22 @@ h1 span {
     line-height: 1.8;
 }
 
+
+/* Player instrument and position */
+
 .profile-modal-info .profile-position {
     color: var(--gold);
     font-weight: 700;
     margin-bottom: 25px;
 }
 
+
 /* =========================================================
-   19. MOBILE PLAYER POP-UPS
+   19. MOBILE PLAYER PROFILES
 ========================================================= */
+
 @media (max-width: 620px) {
+
     .profile-modal {
         padding: 12px;
     }
@@ -680,6 +736,7 @@ h1 span {
     }
 
     .profile-modal-image {
+        width: 100%;
         height: 240px;
         max-height: 240px;
     }
@@ -694,7 +751,13 @@ h1 span {
 
 }
 
+
+/* =========================================================
+   20. ACCESSIBILITY
+========================================================= */
+
 @media (prefers-reduced-motion: reduce) {
+
     html {
         scroll-behavior: auto;
     }
