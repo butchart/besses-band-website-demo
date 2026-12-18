@@ -768,3 +768,14 @@ h1 span {
 
 }
 
+/* =========================================
+   PREVENT PROFILE POP-UP SCROLLING
+========================================= */
+
+.profile-modal {
+    scroll-margin-top: 0;
+}
+
+html:has(.profile-modal:target) {
+    scroll-behavior: auto;
+}
