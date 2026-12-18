@@ -448,6 +448,18 @@
         </div>
 
     </footer>
+<script>
+    function closeProfile() {
+        const currentScroll = window.scrollY;
 
+        history.replaceState(
+            null,
+            "",
+            window.location.pathname + window.location.search
+        );
+
+        window.scrollTo(0, currentScroll);
+    }
+</script>
 </body>
 </html>
