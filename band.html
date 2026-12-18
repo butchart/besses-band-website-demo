@@ -13,7 +13,6 @@
 
     <title>Our Band | Besses o' th' Barn Band</title>
 
-    <!-- Main website stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -26,27 +25,22 @@
     <header class="site-header">
         <div class="shell header-inner">
 
-            <!-- Band logo -->
             <a class="brand" href="index.html">
                 <span class="brand-mark">B</span>
             </a>
 
-            <!-- Navigation menu -->
             <nav class="nav" aria-label="Main navigation">
 
                 <a href="index.html">Home</a>
                 <a href="events.html">Events</a>
                 <a href="vacancies.html">Vacancies</a>
-
-                <a href="band.html" aria-current="page">
-                    Our Band
-                </a>
-
+                <a href="band.html" aria-current="page">Our Band</a>
                 <a href="committee.html">Committee</a>
                 <a href="history.html">History</a>
                 <a href="contact.html">Contact</a>
 
             </nav>
+
         </div>
     </header>
 
@@ -56,18 +50,17 @@
     ========================================= -->
 
     <main>
-        <div class="shell page-top">
 
-            <!-- Page heading -->
-            <h1 class="page-title">
-                Our band.
-            </h1>
+        <div class="shell page-top" id="band-members">
+
+            <h1 class="page-title">Our band.</h1>
 
             <p class="page-intro">
                 Meet the musicians behind the Besses sound.
             </p>
 
             <!-- Main band photograph -->
+
             <img
                 class="photo-feature"
                 src="images/band-group.jpg"
@@ -80,35 +73,29 @@
                  CORNETS
             ========================================= -->
 
-            <section class="group"> 
+            <section class="group">
 
                 <h2>Cornets</h2>
 
                 <div class="profiles">
 
-                    <!-- BAND MEMBER TEMPLATE -->
+                    <!-- CORNET PLAYER TEMPLATE -->
 
                     <article class="profile">
 
-                        <!-- Member photograph -->
                         <div class="portrait">
                             Photo to add
                         </div>
 
-                        <!-- Member information -->
                         <div class="profile-body">
-
                             <h3>Member name</h3>
-
                             <p>Playing position</p>
-
                         </div>
 
                     </article>
 
-                    <!-- Copy the article above to add another cornet player -->
-
                 </div>
+
             </section>
 
 
@@ -129,18 +116,14 @@
                         </div>
 
                         <div class="profile-body">
-
                             <h3>Member name</h3>
-
                             <p>Playing position</p>
-
                         </div>
 
                     </article>
 
-                    <!-- Copy the article above to add another player -->
-
                 </div>
+
             </section>
 
 
@@ -154,7 +137,52 @@
 
                 <div class="profiles">
 
-                    <!-- Copy the article above to add another player -->
+
+                    <!-- ====================================
+                         PLAYER: JAMES BUTCHART
+
+                         Clickable player profile.
+                    ===================================== -->
+
+                    <article class="profile">
+
+                        <a
+                            href="#player-james-butchart"
+                            class="profile-link"
+                            aria-label="View James Butchart's profile"
+                        >
+
+                            <!-- Player photograph -->
+
+                            <div class="portrait">
+
+                                <img
+                                    src="images/test.png"
+                                    alt="James Butchart"
+                                    loading="lazy"
+                                >
+
+                            </div>
+
+                            <!-- Player information -->
+
+                            <div class="profile-body">
+
+                                <h3>James Butchart</h3>
+
+                                <p>Solo Euphonium</p>
+
+                            </div>
+
+                        </a>
+
+                    </article>
+
+
+                    <!-- ====================================
+                         ADD MORE EUPHONIUM OR BARITONE
+                         PLAYERS HERE
+                    ===================================== -->
 
                     <article class="profile">
 
@@ -163,42 +191,14 @@
                         </div>
 
                         <div class="profile-body">
-
                             <h3>Member name</h3>
-
                             <p>Playing position</p>
-
                         </div>
 
                     </article>
-
-                    <!-- BAND MEMBER: James Butchart -->
-
-                    <article class="profile">
-                    
-                        <!-- Member photograph -->
-                        <div class="portrait">
-                            <img
-                                src="images/test.png"
-                                alt="James Butchart"
-                                loading="lazy"
-                            >
-                        </div>
-                    
-                        <!-- Member information -->
-                        <div class="profile-body">
-                    
-                            <h3>James Butchart</h3>
-                    
-                            <p>Solo Euphonium</p>
-                    
-                        </div>
-                    
-                    </article>
-
-                    <!-- Copy the article above to add another player -->
 
                 </div>
+
             </section>
 
 
@@ -219,18 +219,14 @@
                         </div>
 
                         <div class="profile-body">
-
                             <h3>Member name</h3>
-
                             <p>Playing position</p>
-
                         </div>
 
                     </article>
 
-                    <!-- Copy the article above to add another player -->
-
                 </div>
+
             </section>
 
 
@@ -251,18 +247,14 @@
                         </div>
 
                         <div class="profile-body">
-
                             <h3>Member name</h3>
-
                             <p>Playing position</p>
-
                         </div>
 
                     </article>
 
-                    <!-- Copy the article above to add another player -->
-
                 </div>
+
             </section>
 
 
@@ -283,21 +275,120 @@
                         </div>
 
                         <div class="profile-body">
-
                             <h3>Member name</h3>
-
                             <p>Playing position</p>
-
                         </div>
 
                     </article>
 
-                    <!-- Copy the article above to add another player -->
-
                 </div>
+
             </section>
 
         </div>
+
+
+        <!-- ========================================
+             PLAYER PROFILE POP-UPS
+
+             Add new player pop-ups below.
+
+             IMPORTANT:
+             Each pop-up ID must match the link
+             on the player's card.
+        ========================================= -->
+
+
+        <!-- ========================================
+             JAMES BUTCHART PROFILE
+        ========================================= -->
+
+        <div
+            id="player-james-butchart"
+            class="profile-modal"
+            role="dialog"
+            aria-labelledby="james-profile-title"
+        >
+
+            <div class="profile-modal-content">
+
+                <!-- Close profile -->
+
+                <a
+                    href="#band-members"
+                    class="profile-modal-close"
+                    aria-label="Close James Butchart's profile"
+                >
+                    &times;
+                </a>
+
+
+                <!-- Large player photograph -->
+
+                <img
+                    src="images/test.png"
+                    alt="James Butchart"
+                    class="profile-modal-image"
+                >
+
+
+                <!-- Player biography -->
+
+                <div class="profile-modal-info">
+
+                    <h2 id="james-profile-title">
+                        James Butchart
+                    </h2>
+
+                    <p class="profile-position">
+                        Solo Euphonium
+                    </p>
+
+                    <!-- ====================================
+                         EDIT PLAYER BIOGRAPHY HERE
+                    ===================================== -->
+
+                    <h3>About James</h3>
+
+                    <p>
+                        Biography coming soon.
+                    </p>
+
+                    <!-- Optional additional information -->
+
+                    <h3>Musical Background</h3>
+
+                    <p>
+                        Further information coming soon.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ========================================
+             NEW PLAYER PROFILE TEMPLATE
+
+             To add another player:
+
+             1. Copy the entire profile pop-up above.
+             2. Change its unique ID.
+             3. Update the photograph.
+             4. Update the name and position.
+             5. Write the biography.
+             6. Link the player card to the new ID.
+
+             Example:
+             Card link: href="#player-jane-smith"
+             Pop-up ID: id="player-jane-smith"
+
+             Remember to give the profile heading
+             its own unique ID too.
+        ========================================= -->
+
     </main>
 
 
@@ -306,9 +397,11 @@
     ========================================= -->
 
     <footer class="footer">
+
         <div class="shell footer-inner">
 
-            <!-- Band information and rehearsal location -->
+            <!-- Band information -->
+
             <div>
 
                 <strong>
@@ -331,7 +424,9 @@
 
             </div>
 
+
             <!-- Contact links -->
+
             <div>
 
                 <a href="mailto:enquiries@bessesothbarnband1818.com">
@@ -351,6 +446,7 @@
             </div>
 
         </div>
+
     </footer>
 
 </body>
