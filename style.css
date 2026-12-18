@@ -1,51 +1,24 @@
 /* =========================================================
    BESSES O' TH' BARN BRASS BAND
    MAIN WEBSITE STYLESHEET
-
-   Sections:
-   01. Colours and Variables
-   02. Global Styles
-   03. Layout
-   04. Header and Navigation
-   05. Hero Section
-   06. Typography
-   07. Buttons and Links
-   08. Content Sections
-   09. Events
-   10. Vacancies and Cards
-   11. Images
-   12. Band and Committee Profiles
-   13. Contact Information
-   14. Rehearsal Location
-   15. Footer
-   16. Responsive Design
 ========================================================= */
 
 
 /* =========================================================
    01. COLOURS AND VARIABLES
-
-   Change these values to update the website's
-   main colour scheme.
 ========================================================= */
 
 :root {
-
-    /* Main backgrounds */
     --black: #111111;
     --panel: #1b1a1a;
 
-    /* Brand colours */
     --red: #c52032;
     --gold: #d4b579;
 
-    /* Text colours */
     --white: #f7f4ee;
     --muted: #c0bbb5;
 
-    /* Borders */
     --line: #393332;
-
 }
 
 
@@ -63,15 +36,12 @@ html {
 
 body {
     margin: 0;
-
     background: var(--black);
     color: var(--white);
 
-    font: 16px/1.55 system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI",
+          Arial, sans-serif;
 }
-
-
-/* Links */
 
 a {
     color: inherit;
@@ -83,16 +53,34 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
 
 /* =========================================================
-   03. LAYOUT
+   03. MAIN LAYOUT
 ========================================================= */
-
-/* Main content width */
 
 .shell {
     width: min(1160px, calc(100% - 44px));
-    margin: auto;
+    margin: 0 auto;
+}
+
+.page-top {
+    padding: 78px 0 44px;
+}
+
+.section {
+    padding: 76px 0;
+    border-top: 1px solid var(--line);
+}
+
+.section.alt {
+    background: #181717;
 }
 
 
@@ -100,15 +88,10 @@ a:focus-visible {
    04. HEADER AND NAVIGATION
 ========================================================= */
 
-/* Header background */
-
 .site-header {
     background: #101010;
     border-bottom: 1px solid var(--line);
 }
-
-
-/* Header layout */
 
 .header-inner {
     min-height: 86px;
@@ -120,396 +103,6 @@ a:focus-visible {
     gap: 24px;
 }
 
-
-/* Band branding */
-
 .brand {
     display: flex;
-    align-items: center;
-
-    gap: 0;
-
-    font-family: Georgia, serif;
-    font-size: 19px;
-}
-
-
-/* Band logo */
-
-.brand-mark {
-    width: 62px;
-    height: 68px;
-
-    display: grid;
-    place-items: center;
-
-    position: relative;
-
-    /* Official band logo */
-    background-image: url("images/logo.png");
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    /* Hide the temporary letter B */
-    font-size: 0;
-
-    border: 0;
-    border-radius: 12px;
-
-    color: var(--gold);
-}
-
-
-/* Optional logo image element */
-
-.brand-mark img {
-    position: absolute;
-    inset: 0;
-
-    width: 100%;
-    height: 100%;
-
-    object-fit: contain;
-    background: #101010;
-}
-
-.brand-mark img:not([src]) {
-    display: none;
-}
-
-
-/* Navigation */
-
-.nav {
-    display: flex;
-    flex-wrap: wrap;
-
-    gap: 22px;
-
-    font-size: 13px;
-    color: #ded8d0;
-}
-
-
-/* Active page and hover */
-
-.nav a[aria-current="page"],
-.nav a:hover {
-    color: var(--gold);
-}
-
-
-/* =========================================================
-   05. HERO SECTION
-
-   Main homepage introduction.
-========================================================= */
-
-.hero {
-    padding: 110px 0 115px;
-
-    background: radial-gradient(
-        ellipse at 95% 35%,
-        #951627 0%,
-        #57131c 31%,
-        transparent 67%
-    );
-}
-
-
-/* Hero introduction */
-
-.hero p {
-    font-size: 19px;
-    color: var(--muted);
-
-    max-width: 620px;
-    margin-bottom: 28px;
-}
-
-
-/* =========================================================
-   06. TYPOGRAPHY
-========================================================= */
-
-/* Remove default top margins */
-
-h1,
-h2,
-h3,
-p {
-    margin-top: 0;
-}
-
-
-/* Main page heading */
-
-h1 {
-    font-size: clamp(48px, 7.4vw, 100px);
-
-    letter-spacing: -0.065em;
-    line-height: 1.04;
-
-    max-width: 900px;
-    margin-bottom: 23px;
-
-    font-weight: 750;
-}
-
-
-/* Gold highlight in headings */
-
-h1 span {
-    color: var(--gold);
-}
-
-
-/* Page headings */
-
-.section h2,
-.page-title {
-    font-size: clamp(35px, 4.6vw, 56px);
-
-    letter-spacing: -0.045em;
-    line-height: 1.12;
-
-    margin-bottom: 12px;
-}
-
-
-/* Page introduction */
-
-.page-intro {
-    font-size: 17px;
-    color: var(--muted);
-
-    max-width: 620px;
-    margin-bottom: 28px;
-}
-
-
-/* Muted text */
-
-.muted {
-    color: var(--muted);
-}
-
-
-/* =========================================================
-   07. BUTTONS AND LINKS
-========================================================= */
-
-/* Primary buttons */
-
-.button {
-    display: inline-block;
-
-    padding: 14px 24px;
-
-    background: var(--red);
-    color: white;
-
-    border: 1px solid var(--red);
-    border-radius: 10px;
-
-    font-size: 14px;
-    font-weight: 700;
-
-    transition:
-        border-color 0.2s ease,
-        background-color 0.2s ease;
-}
-
-
-/* Button hover */
-
-.button:hover {
-    background: #e02b41;
-}
-
-
-/* Secondary outlined button */
-
-.button.outline {
-    background: transparent;
-
-    border-color: var(--gold);
-    color: var(--gold);
-}
-
-
-/* Text links */
-
-.text-link {
-    color: var(--gold);
-
-    font-size: 14px;
-    font-weight: 700;
-}
-
-
-/* =========================================================
-   08. CONTENT SECTIONS
-========================================================= */
-
-/* Standard section */
-
-.section {
-    padding: 76px 0;
-    border-top: 1px solid var(--line);
-}
-
-
-/* Alternative section background */
-
-.section.alt {
-    background: #181717;
-}
-
-
-/* Section heading layout */
-
-.section-head {
-    display: flex;
-
-    justify-content: space-between;
-    align-items: end;
-
-    gap: 25px;
-    margin-bottom: 26px;
-}
-
-
-/* Section description */
-
-.section-head p {
-    color: var(--muted);
-}
-
-
-/* Standard page content */
-
-.page-top {
-    padding: 78px 0 44px;
-}
-
-
-/* Page title spacing */
-
-.page-title {
-    margin-bottom: 18px;
-}
-
-
-/* Content groups */
-
-.group {
-    margin: 38px 0 48px;
-}
-
-
-/* Group headings */
-
-.group h2 {
-    font-size: 29px;
-
-    border-bottom: 1px solid var(--line);
-
-    padding-bottom: 14px;
-}
-
-
-/* General three-column grid */
-
-.grid {
-    display: grid;
-
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-
-    gap: 18px;
-}
-
-
-/* =========================================================
-   09. EVENTS
-========================================================= */
-
-/* Individual event row */
-
-.event-row {
-    display: grid;
-
-    grid-template-columns: 100px 1fr auto;
-
-    gap: 24px;
-    align-items: center;
-
-    padding: 26px 0;
-
-    border-top: 1px solid var(--line);
-    border-radius: 10px;
-}
-
-
-/* Event title */
-
-.event-row h3 {
-    font-size: 22px;
-    margin: 0 0 5px;
-}
-
-
-/* Event description */
-
-.event-row p {
-    color: var(--muted);
-
-    font-size: 14px;
-    margin: 0;
-}
-
-
-/* Event date */
-
-.event-date {
-    font-size: 23px;
-    font-weight: 700;
-
-    color: var(--gold);
-}
-
-
-/* Coming soon panel */
-
-.empty-state {
-    padding: 35px;
-
-    background: var(--panel);
-
-    border: 1px solid var(--line);
-    border-radius: 18px;
-
-    overflow: hidden;
-}
-
-
-/* Coming soon heading */
-
-.empty-state h3 {
-    font-size: 25px;
-    margin-bottom: 7px;
-}
-
-
-/* Coming soon description */
-
-.empty-state p {
-    color: var(--muted);
-    max-width: 560px;
-}
-
-
-/* =========================================================
-   10. VACANCIES AND CARDS
-========================================================= */
+    align-items: center
