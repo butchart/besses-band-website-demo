@@ -1,0 +1,1 @@
+Add a transparent logo named logo.png here. The site will display it automatically once added.
