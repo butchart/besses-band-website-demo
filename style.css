@@ -105,4 +105,688 @@ p {
 
 .brand {
     display: flex;
-    align-items: center
+    align-items: center;
+    gap: 0;
+
+    font-family: Georgia, serif;
+    font-size: 19px;
+}
+
+
+/* Official band logo */
+
+.brand-mark {
+    width: 62px;
+    height: 68px;
+
+    display: grid;
+    place-items: center;
+
+    position: relative;
+
+    background-image: url("images/logo.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-size: 0;
+    color: var(--gold);
+
+    border: 0;
+    border-radius: 12px;
+}
+
+
+/* Optional logo image */
+
+.brand-mark img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+.brand-mark img:not([src]) {
+    display: none;
+}
+
+
+/* Navigation menu */
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 22px;
+
+    font-size: 13px;
+    color: #ded8d0;
+}
+
+.nav a[aria-current="page"],
+.nav a:hover {
+    color: var(--gold);
+}
+
+
+/* =========================================================
+   05. HOMEPAGE HERO
+========================================================= */
+
+.hero {
+    padding: 110px 0 115px;
+
+    background: radial-gradient(
+        ellipse at 95% 35%,
+        #951627 0%,
+        #57131c 31%,
+        transparent 67%
+    );
+}
+
+.hero p {
+    font-size: 19px;
+    color: var(--muted);
+
+    max-width: 620px;
+    margin-bottom: 28px;
+}
+
+
+/* =========================================================
+   06. TYPOGRAPHY
+========================================================= */
+
+h1 {
+    font-size: clamp(48px, 7.4vw, 100px);
+    letter-spacing: -0.065em;
+    line-height: 1.04;
+
+    max-width: 900px;
+    margin-bottom: 23px;
+
+    font-weight: 750;
+}
+
+h1 span {
+    color: var(--gold);
+}
+
+.section h2,
+.page-title {
+    font-size: clamp(35px, 4.6vw, 56px);
+    letter-spacing: -0.045em;
+    line-height: 1.12;
+
+    margin-bottom: 12px;
+}
+
+.page-title {
+    margin-bottom: 18px;
+}
+
+.page-intro {
+    font-size: 17px;
+    color: var(--muted);
+
+    max-width: 620px;
+    margin-bottom: 28px;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+
+/* =========================================================
+   07. BUTTONS AND LINKS
+========================================================= */
+
+.button {
+    display: inline-block;
+
+    padding: 14px 24px;
+
+    background: var(--red);
+    color: white;
+
+    border: 1px solid var(--red);
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: background-color 0.2s ease;
+}
+
+.button:hover {
+    background: #e02b41;
+}
+
+.button.outline {
+    background: transparent;
+
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+.button.outline:hover {
+    background: #29231b;
+}
+
+.text-link {
+    color: var(--gold);
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   08. CONTENT SECTIONS
+========================================================= */
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+    gap: 25px;
+    margin-bottom: 26px;
+}
+
+.section-head p {
+    color: var(--muted);
+}
+
+.group {
+    margin: 38px 0 48px;
+}
+
+.group h2 {
+    font-size: 29px;
+
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 14px;
+}
+
+
+/* =========================================================
+   09. EVENTS
+========================================================= */
+
+.event-row {
+    display: grid;
+    grid-template-columns: 100px 1fr auto;
+
+    gap: 24px;
+    align-items: center;
+
+    padding: 26px 0;
+
+    border-top: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+.event-row h3 {
+    font-size: 22px;
+    margin: 0 0 5px;
+}
+
+.event-row p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0;
+}
+
+.event-date {
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--gold);
+}
+
+
+/* Coming soon panel */
+
+.empty-state {
+    padding: 35px;
+
+    background: var(--panel);
+
+    border: 1px solid var(--line);
+    border-radius: 18px;
+
+    overflow: hidden;
+}
+
+.empty-state h3 {
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.empty-state p {
+    color: var(--muted);
+    max-width: 560px;
+}
+
+
+/* =========================================================
+   10. VACANCIES AND CARDS
+
+   Desktop: 3 columns
+   Tablet:  2 columns
+   Mobile:  1 column
+========================================================= */
+
+.grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.card {
+    min-width: 0;
+    min-height: 180px;
+
+    padding: 29px;
+
+    background: var(--panel);
+
+    border: 1px solid var(--line);
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    transition:
+        border-color 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.card:hover {
+    border-color: #72583d;
+}
+
+.card h3 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: var(--muted);
+
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.card a {
+    color: var(--gold);
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   11. BAND PHOTOGRAPHS AND SPLIT LAYOUT
+
+   This section fixes the oversized homepage photograph.
+========================================================= */
+
+/* Two-column layout */
+
+.feature-split {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    align-items: center;
+    gap: 45px;
+}
+
+.feature-split > * {
+    min-width: 0;
+}
+
+.feature-split p {
+    color: var(--muted);
+    max-width: 440px;
+}
+
+
+/* Main band photograph */
+
+.photo-feature {
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
+
+    height: auto;
+    max-height: 380px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border: 1px solid var(--line);
+    border-radius: 18px;
+}
+
+
+/* =========================================================
+   12. OUR BAND AND COMMITTEE PROFILES
+
+   Desktop: 4 columns
+   Tablet:  3 columns
+   Mobile:  2 columns
+========================================================= */
+
+.profiles {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+
+/* Individual member card */
+
+.profile {
+    min-width: 0;
+
+    background: var(--panel);
+
+    border: 1px solid var(--line);
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    transition: border-color 0.2s ease;
+}
+
+.profile:hover {
+    border-color: #72583d;
+}
+
+
+/* Member photograph container */
+
+.portrait {
+    width: 100%;
+    aspect-ratio: 4 / 4.5;
+
+    display: grid;
+    place-items: center;
+
+    padding: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #322b2a,
+        #201d1d
+    );
+
+    color: #9b8c7c;
+
+    font-size: 13px;
+    text-align: center;
+
+    overflow: hidden;
+}
+
+
+/* Member photograph */
+
+.portrait:has(img) {
+    padding: 0;
+}
+
+.portrait img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* Member information */
+
+.profile-body {
+    padding: 17px;
+}
+
+.profile h3 {
+    font-size: 18px;
+    margin: 0 0 4px;
+}
+
+.profile p {
+    font-size: 13px;
+    color: var(--gold);
+
+    margin: 0;
+}
+
+
+/* =========================================================
+   13. CONTACT INFORMATION
+========================================================= */
+
+.contact-box {
+    min-width: 0;
+
+    padding: 28px;
+
+    background: var(--panel);
+
+    border: 1px solid var(--line);
+    border-radius: 18px;
+
+    overflow: hidden;
+}
+
+.contact-box h2 {
+    font-size: 25px;
+}
+
+.contact-box p {
+    color: var(--muted);
+}
+
+.contact-box a:not(.button) {
+    color: var(--gold);
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   14. REHEARSAL ROOM LOCATION
+========================================================= */
+
+.location-panel {
+    min-height: 240px;
+
+    padding: 38px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        #9e1728,
+        #cf2437
+    );
+
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.location-panel span {
+    font-size: 13px;
+    color: #ffe3e3;
+}
+
+.location-panel strong {
+    font-size: clamp(28px, 4vw, 43px);
+    letter-spacing: -0.04em;
+}
+
+.location-panel p {
+    color: #fff0ee;
+    margin: 8px 0 0;
+}
+
+.location-section .feature-split p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   15. FOOTER
+========================================================= */
+
+.footer {
+    padding: 38px 0;
+
+    border-top: 1px solid var(--line);
+
+    color: #a7a09a;
+    font-size: 13px;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.footer strong {
+    color: var(--white);
+}
+
+.footer a {
+    color: var(--gold);
+}
+
+
+/* =========================================================
+   16. RESPONSIVE DESIGN
+
+   These rules must remain at the bottom.
+========================================================= */
+
+
+/* TABLETS - 900px and below */
+
+@media (max-width: 900px) {
+
+    .header-inner {
+        align-items: flex-start;
+        flex-direction: column;
+
+        padding: 16px 0;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .profiles {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* MOBILE PHONES - 620px and below */
+
+@media (max-width: 620px) {
+
+    .shell {
+        width: min(100% - 32px, 1160px);
+    }
+
+    .nav {
+        gap: 12px 17px;
+    }
+
+    .hero {
+        padding: 75px 0 85px;
+    }
+
+    h1 {
+        letter-spacing: -0.05em;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .section-head {
+        display: block;
+    }
+
+    .section-head .text-link {
+        display: inline-block;
+        margin-top: 8px;
+    }
+
+    /* Stack vacancy cards */
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Stack homepage photograph and text */
+
+    .feature-split {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .photo-feature {
+        max-height: 300px;
+    }
+
+    /* Keep member profiles in two columns */
+
+    .profiles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .event-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .card {
+        min-height: 0;
+    }
+
+    .page-top {
+        padding: 56px 0 25px;
+    }
+
+    .brand {
+        font-size: 17px;
+    }
+
+    .location-panel {
+        padding: 28px;
+    }
+
+}
